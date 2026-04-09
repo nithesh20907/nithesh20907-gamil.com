@@ -1,0 +1,5 @@
+{
+  "name": "Aetheris: Autonomous Experimentation Agent",
+  "description": "An automated experimentation platform that designs experiments, optimizes parameters, runs simulations in virtual environments, and iteratively refines approaches using AI and Bayesian optimization.",
+  "requestFramePermissions": []
+}
